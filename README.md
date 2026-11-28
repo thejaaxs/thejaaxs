@@ -1,151 +1,218 @@
+# Hey, I'm Thejas 👋
 
-# Hey there! 👋 I'm Thejas
+### Software Engineer | Aspiring SDET | Automation & AI Enthusiast
 
-### 💻 Software Engineer | Aspiring SDET | Automation Enthusiast
+I enjoy building reliable software, solving engineering problems, and understanding how systems work under the hood.
 
-Passionate about software engineering, test automation, problem-solving, and building reliable applications.
+Currently focused on mastering **Test Automation and SDET Engineering**, while exploring AI, full-stack development, infrastructure, competitive programming, and Web3.
 
-Currently focused on mastering **JavaScript, TypeScript, Playwright, BDD, and Cucumber** to become an exceptional Software Development Engineer in Test (SDET). 🚀
+> Learn by building. Improve by breaking. Master by practising. 🚀
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 💻 Software Engineer passionate about quality engineering.
-- 🧪 Focused on mastering SDET and test automation.
-- ⚡ Learning Advanced JavaScript and TypeScript.
-- 🎭 Exploring Playwright with BDD, Cucumber, and Gherkin.
-- 🧠 Practicing Data Structures & Algorithms (DSA) and OOPs.
-- 🔌 Exploring API Automation and Database Testing.
-- 🔄 Learning CI/CD, GitHub Actions, Jenkins, and Docker.
-- 🎯 Goal: Build enterprise-level automation frameworks.
+- 🧪 Focused on becoming an exceptional **Software Development Engineer in Test (SDET)**.
+- 🎭 Learning JavaScript, TypeScript, Playwright, BDD, and Cucumber.
+- 🧠 Strengthening DSA, OOP, databases, and computer science fundamentals.
+- 🤖 Exploring LLMs, RAG, AI agents, and model evaluation.
+- ⚙️ Exploring backend engineering, cloud infrastructure, and DevOps.
+- ⛓️ Interested in blockchain development with Solana and Rust.
+
+**Goal:** Build production-quality applications, scalable automation frameworks, and useful developer tools.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming Languages
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🎭 Automation & Testing
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-- End-to-End Testing
-- BDD & Gherkin
-- Cucumber.js
-- Page Object Model (POM)
-- Fixtures & Hooks
-- Cross-Browser Testing
-- API Automation
-- Database Validation
-- Test Reporting & Debugging
-
-### 🌐 Web Technologies
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### ⚙️ DevOps & CI/CD
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### 🧠 Computer Science Fundamentals
-
-- Data Structures & Algorithms (DSA)
-- Object-Oriented Programming (OOPs)
-- Operating Systems
-- Computer Networks
-- Database Management Systems (DBMS)
-- Software Testing Fundamentals
-- Software Design Principles
-- Design Patterns
+| Category | Technologies |
+|:---|:---|
+| **Languages** | JavaScript · TypeScript · C++ · SQL · Rust |
+| **Automation** | Playwright · Cucumber.js · Gherkin · Postman |
+| **Testing** | API Testing · POM · Fixtures · Cross-browser Testing |
+| **Frontend** | HTML · CSS · React · Next.js · Tailwind CSS |
+| **Backend** | Node.js · Express.js |
+| **Databases** | PostgreSQL · MongoDB · Prisma · Drizzle |
+| **DevOps** | Git · GitHub Actions · Jenkins · Docker · Kubernetes |
+| **AI & LLMs** | Transformers · Hugging Face · RAG · Agents · Evals |
+| **Web3** | Solana · Anchor · Rust · Smart Contracts |
 
 ---
 
-## 📚 My Learning Roadmap
+## 🗺️ Learning Roadmaps
 
-| Area | Learning Focus |
-|---|---|
-| JavaScript | Core Concepts, ES6+, Advanced JavaScript |
-| TypeScript | Types, Interfaces, Generics |
-| DSA | Arrays, Strings, Hash Maps, Recursion, Trees |
-| OOPs | Encapsulation, Inheritance, Polymorphism, Abstraction |
-| Playwright | UI Automation, Locators, Fixtures, POM |
-| BDD | Cucumber.js, Gherkin, Step Definitions |
-| API Testing | REST APIs, HTTP Methods, Assertions |
-| Database | SQL, Queries, Data Validation |
-| CI/CD | GitHub Actions, Jenkins, Docker |
-| Framework Design | Scalable & Reusable Automation Frameworks |
+My learning approach is simple: understand the fundamentals, build projects, experiment, and learn by solving real engineering problems.
+
+<details>
+<summary><strong>🧪 1. SDET & Test Automation</strong></summary>
+
+### Core Learning
+
+- JavaScript, ES6+, Async JavaScript, and TypeScript
+- OOP, DSA, SOLID principles, and design patterns
+- Playwright architecture, locators, fixtures, hooks, and debugging
+- BDD, Cucumber.js, Gherkin, and step definitions
+- Page Object Model and reusable framework architecture
+- API automation and database validation
+- Cross-browser testing and parallel execution
+- CI/CD with GitHub Actions, Jenkins, and Docker
+- Test strategy, reporting, and automation best practices
+
+### Hands-on Projects
+
+1. E-commerce E2E Automation Framework
+2. Authentication & Authorization Test Suite
+3. Banking Application Automation
+4. REST API Automation Framework
+5. Playwright + Cucumber BDD Framework
+6. Data-driven Testing Framework
+7. Cross-browser Testing with CI/CD
+8. Enterprise-style Automation Framework
+
+</details>
+
+<details>
+<summary><strong>🤖 2. AI, LLMs & Agent Engineering</strong></summary>
+
+### Core Learning
+
+- AI, Deep Learning, NLP, and Neural Networks
+- Transformers, Attention, and Positional Encoding
+- RNNs, LSTMs, and CNN fundamentals
+- KV Cache, GQA, and MLA
+- Hugging Face and model implementation
+- Embeddings, Vector Databases, and RAG
+- Context Engineering and Memory Systems
+- Building AI Agents from First Principles
+- LLM Observability, Tracing, and Evaluation
+- Fine-tuning and Reinforcement Learning
+
+### Projects
+
+1. Agent Framework from Scratch
+2. AI Memory Framework
+3. Fine-tuning & Model Evaluation System
+4. Coding Agent Inspired by Devin
+
+</details>
+
+<details>
+<summary><strong>☁️ 3. Infrastructure, Cloud & DevOps</strong></summary>
+
+### Core Learning
+
+- Linux, Bash, and Process Management
+- Virtual Machines and Reverse Proxies
+- Networking and TLS Certificates
+- Containers, Docker, and Kubernetes
+- CI/CD and Deployment Strategies
+- Monitoring and Observability
+- Infrastructure as Code
+- CDNs, Object Storage, and Sandboxing
+
+### Projects & Platforms
+
+- E2B
+- Cloudflare Workers
+- Replit-style execution environments
+
+### Reading
+
+- [E2B Blog](https://e2b.dev/blog)
+- [Modal Blog](https://modal.com/blog)
+
+</details>
+
+<details>
+<summary><strong>🌐 4. Full-Stack Development</strong></summary>
+
+### Core Learning
+
+- HTML, CSS, and Modern JavaScript
+- Browser JavaScript vs Node.js
+- HTTP, REST APIs, and Backend Architecture
+- Express.js and Database Integration
+- PostgreSQL, MongoDB, Prisma, and Drizzle
+- TypeScript and Monorepos
+- React, Tailwind CSS, and Next.js
+- WebSockets, WebRTC, Queues, and Pub/Sub
+
+### Projects
+
+1. Todo Application
+2. AI-powered App Builder
+3. Competitive Programming Platform
+4. Trading Application
+
+</details>
+
+<details>
+<summary><strong>🧠 5. DSA & Competitive Programming</strong></summary>
+
+### Core Learning
+
+- C++ Fundamentals and Problem Solving
+- Arrays, Strings, and 2D Arrays
+- Sorting, Searching, and Complexity Analysis
+- Hashing, Prefix Sums, and Sliding Windows
+- Recursion and Backtracking
+- Linked Lists, Stacks, and Queues
+- Trees, BSTs, Heaps, and Tries
+- Greedy Algorithms and Dynamic Programming
+- Graph Algorithms and Segment Trees
+
+### Practice Platforms
+
+- [LeetCode](https://leetcode.com/)
+- [Codeforces](https://codeforces.com/)
+- [AtCoder](https://atcoder.jp/)
+
+### Learning Resources
+
+- [Harvard CS50](https://cs50.harvard.edu/)
+- [Codeforces EDU](https://codeforces.com/edu)
+- [CP-Algorithms](https://cp-algorithms.com/)
+
+</details>
+
+<details>
+<summary><strong>⛓️ 6. Blockchain & Solana</strong></summary>
+
+### Core Learning
+
+- Blockchain Fundamentals and Cryptography
+- Solana Architecture and Account Model
+- PDAs, Wallet Adapters, and Solana SDKs
+- Solana Token Program
+- Rust Fundamentals and Advanced Rust
+- Anchor Framework and Smart Contracts
+- DeFi: AMMs, DLMMs, CLMMs, and Perpetuals
+- Indexing, MPC, and Shamir's Secret Sharing
+
+### Projects
+
+1. Decentralized Exchange (DEX)
+2. Centralized Exchange (CEX)
+3. Crypto Wallet
+4. Prediction Market
+5. Staking & Escrow Applications
+
+### Resources
+
+- [Solana Foundation Curriculum](https://github.com/solana-foundation/curriculum)
+- [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
+
+</details>
 
 ---
 
-## 🏗️ Projects & Hands-on Practice
+## 🚀 How I Learn
 
-My goal is to build real-world automation projects that demonstrate practical engineering skills.
-
-1. 🛒 E-Commerce End-to-End Automation Framework
-2. 🔐 Authentication & Authorization Testing
-3. 🏦 Banking Application Automation
-4. 🌐 REST API Automation Framework
-5. 🎭 BDD Framework using Playwright & Cucumber
-6. 📊 Data-Driven Testing Framework
-7. 🗄️ Database Validation Automation
-8. 🔄 CI/CD Integrated Automation Framework
-9. 🌍 Cross-Browser Testing Framework
-10. 🏢 Enterprise-Level Playwright Automation Framework
-
----
-
-## 🧩 Problem Solving
-
-- JavaScript Coding Challenges
-- TypeScript Programming Problems
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Logical Problem Solving
-- Automation Coding Challenges
-- Framework Design & Implementation
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=thejaaxs&show_icons=true&theme=tokyonight&hide_border=true" height="165" /> -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thejaaxs&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thejaaxs&layout=compact&theme=tokyonight&hide_border=true" height="165" /> -->
-</p>
-
----
-
-<!-- ## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=thejaaxs&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p> -->
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thejaaxs&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
+- Build real-world projects instead of just watching tutorials.
+- Practise coding and problem-solving consistently.
+- Read official documentation and explore open-source repositories.
+- Test applications, investigate failures, and understand root causes.
+- Document concepts and continuously improve implementations.
 
 ---
 
@@ -153,30 +220,28 @@ My goal is to build real-world automation projects that demonstrate practical en
 
 ```javascript
 const thejas = {
-    role: "Software Engineer",
-    careerGoal: "Master SDET Engineering",
+  role: "Software Engineer",
 
-    learning: [
-        "Advanced JavaScript",
-        "TypeScript",
-        "Playwright",
-        "BDD & Cucumber",
-        "Data Structures & Algorithms",
-        "Object-Oriented Programming",
-        "API Automation",
-        "System Design",
-        "CI/CD"
-    ],
+  primaryGoal: "Become an exceptional SDET",
 
-    building: [
-        "Real-World Automation Projects",
-        "Reusable Testing Frameworks",
-        "Enterprise-Level SDET Framework"
-    ],
+  focusingOn: [
+    "JavaScript",
+    "TypeScript",
+    "Playwright",
+    "BDD & Cucumber",
+    "API & Database Testing",
+    "Automation Framework Design"
+  ],
 
-    philosophy: "Learn by Building. Improve by Breaking. Master by Practicing.",
+  exploring: [
+    "AI & Agent Engineering",
+    "Full-Stack Development",
+    "Cloud & DevOps",
+    "DSA & Competitive Programming",
+    "Solana & Web3"
+  ],
 
-    goal: "Become an exceptional Software Development Engineer in Test."
+  philosophy: "Learn by Building. Improve by Breaking. Master by Practising."
 };
 
 console.log("Always Learning. Always Building. 🚀");
@@ -184,22 +249,40 @@ console.log("Always Learning. Always Building. 🚀");
 
 ---
 
-## 🤝 Let's Connect
+## 📊 GitHub Statistics
 
-- 💼 LinkedIn: (https://in.linkedin.com/in/thejaaxs)
-- 🌐 Portfolio: (https://github.com/thejaaxs)
-- 📧 Email: (mailto:letsmailthejasganiga@example.com)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=thejaaxs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thejaaxs&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thejaaxs&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thejaaxs&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Graph" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/thejaaxs">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://in.linkedin.com/in/thejaaxs">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <b>💡 Code. Test. Automate. Innovate. Repeat.</b>
-</p>
-
-<p align="center">
+  <strong>💡 Code. Test. Automate. Build. Innovate. Repeat.</strong>
+  <br/><br/>
   ⭐ If you find my repositories useful, consider giving them a star!
-</p>
-
-<p align="center">
-  <i>"Consistency beats intensity. Keep learning, keep building."</i> 🚀
+  <br/><br/>
+  <em>"Consistency beats intensity. Keep learning, keep building."</em> 🚀
 </p>
