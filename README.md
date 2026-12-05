@@ -1,4 +1,4 @@
-# Hey, I'm Thejas 👋 
+# Hey, I'm Thejas 👋
 
 ### Software Engineer | Aspiring SDET | Automation & AI Enthusiast
 
